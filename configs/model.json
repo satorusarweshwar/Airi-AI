@@ -1,0 +1,12 @@
+
+{
+  "model_name": "Airi 1",
+  "architecture": "decoder_transformer",
+  "vocab_size": 16000,
+  "hidden_size": 256,
+  "num_layers": 6,
+  "num_attention_heads": 8,
+  "max_sequence_length": 512,
+  "dropout": 0.1,
+  "tie_embeddings": true
+}
