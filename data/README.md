@@ -27,4 +27,4 @@ high-quality text.
 - Remove corrupted and duplicate content.
 - Keep language metadata where possible.
 
-Do not upload large datasets directly to GitHub.
+
